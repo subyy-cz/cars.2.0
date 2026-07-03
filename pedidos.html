@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meus Pedidos — Track Cars</title>
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/pedidos.css">
+</head>
+<body>
+
+<header class="site-header">
+  <input type="checkbox" id="navToggle" class="nav-toggle-checkbox">
+  <nav class="nav">
+    <a href="index.html" class="logo"><img src="img/logo-dark-bg.png" alt="Track Cars" class="logo-img"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Quem Somos</a></li>
+      <li><a href="produtos.html">Modelos</a></li>
+      <li><a href="busca.html">Buscar</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cadastro.html" class="icon-btn" aria-label="Cadastro / Login"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      <a href="pedidos.html" class="icon-btn" aria-label="Pedidos" style="border-color:var(--gold);color:var(--gold);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M3 4h2l2.4 12.2A2 2 0 0 0 9.4 18H18a2 2 0 0 0 2-1.6L21.6 7H6" stroke="currentColor" stroke-width="1.5"/><circle cx="9" cy="21" r="1.3" fill="currentColor"/><circle cx="18" cy="21" r="1.3" fill="currentColor"/></svg><span class="badge">2</span></a>
+      <label for="navToggle" class="nav-toggle icon-btn" aria-label="Menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.5"/></svg></label>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section class="section-tight page-intro">
+    <div class="container">
+      <p class="eyebrow">Minha Conta</p>
+      <h1 class="page-title">Pedidos</h1>
+      <p class="page-lede muted">Reveja os modelos selecionados, ajuste a quantidade de unidades e confirme os dados antes de avançar para o contato comercial.</p>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container orders-layout">
+
+      <div class="orders-list">
+
+        <div class="order-row">
+          <div class="order-img"><img src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16?q=80&w=300&auto=format&fit=crop" alt="Vetra GT vermelho"></div>
+          <div class="order-info">
+            <h3>Vetra GT</h3>
+            <p class="muted" style="font-size:13px;">Coupé · V8 Biturbo · Vermelho Corsa</p>
+            <span class="tag" style="margin-top:8px;">Novo</span>
+          </div>
+          <div class="order-qty">
+            <label class="field-hint" for="qty1">Unidades</label>
+            <input type="number" id="qty1" class="qty-input" value="1" min="1" inputmode="numeric" aria-label="Quantidade">
+          </div>
+          <div class="order-total">
+            <span class="field-hint">Subtotal</span>
+            <strong class="row-total">R$ 1.480.000,00</strong>
+          </div>
+        </div>
+
+        <div class="order-row">
+          <div class="order-img"><img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?q=80&w=300&auto=format&fit=crop" alt="Auren Spyder preto"></div>
+          <div class="order-info">
+            <h3>Auren Spyder</h3>
+            <p class="muted" style="font-size:13px;">Conversível · Elétrico · Preto Ônix</p>
+            <span class="tag" style="margin-top:8px;">Lançamento</span>
+          </div>
+          <div class="order-qty">
+            <label class="field-hint" for="qty2">Unidades</label>
+            <input type="number" id="qty2" class="qty-input" value="1" min="1" inputmode="numeric" aria-label="Quantidade">
+          </div>
+          <div class="order-total">
+            <span class="field-hint">Subtotal</span>
+            <strong class="row-total">R$ 2.150.000,00</strong>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ============ SUMMARY ============ -->
+      <aside class="order-summary">
+        <h3>Resumo do Pedido</h3>
+        <div class="order-summary-row">
+          <span class="muted">Itens (2)</span>
+          <span>R$ 3.630.000,00</span>
+        </div>
+        <div class="order-summary-row">
+          <span class="muted">Frete / Entrega</span>
+          <span class="muted">A combinar</span>
+        </div>
+        <hr class="rule" style="margin:18px 0;">
+        <div class="order-summary-row order-summary-total">
+          <span>Total Estimado</span>
+          <strong>R$ 3.630.000,00</strong>
+        </div>
+
+        <form class="field" style="margin-top:28px;">
+          <label for="obsPedido">Observações (opcional)</label>
+          <textarea id="obsPedido" name="observacoes" placeholder="Cor específica, prazo desejado, forma de pagamento..." style="min-height:90px;"></textarea>
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top:20px;">Confirmar Pedido</button>
+        </form>
+        <a href="produtos.html" class="btn-text" style="display:block;text-align:center;margin-top:20px;">← Continuar explorando modelos</a>
+      </aside>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo" style="margin-bottom:16px;"><img src="img/logo-dark-bg.png" alt="Track Cars" class="logo-img"></a>
+        <p class="muted" style="font-size:14px;max-width:280px;">Concessionária especializada em automóveis de alta performance, novos e seminovos, com curadoria técnica dedicada.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="sobre.html">Quem Somos</a></li>
+          <li><a href="produtos.html">Modelos</a></li>
+          <li><a href="busca.html">Buscar</a></li>
+          <li><a href="pedidos.html">Meus Pedidos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Atendimento</h4>
+        <ul>
+          <li><a href="contato.html">Contato</a></li>
+          <li><a href="cadastro.html">Criar Conta</a></li>
+          <li><a href="#">Test Drive</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li class="muted">Lorem ipsum dolor sit amet</li>
+          <li class="muted">loremipsum@dolor.com</li>
+          <li class="muted">Lorem ipsum dolor sit</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Track Cars. Todos os direitos reservados.</span>
+      <span>Projeto acadêmico — conteúdo ilustrativo</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

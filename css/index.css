@@ -1,0 +1,158 @@
+/* ===================================
+   CSS da página INICIAL (index.html)
+   =================================== */
+
+.hero {
+  padding: 50px 0 70px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-visual {
+  position: relative;
+}
+
+.hero-title {
+  font-size: 44px;
+  line-height: 1.15;
+  margin-top: 18px;
+}
+
+.hero-title em {
+  font-style: normal;
+  color: #c9a227;
+}
+
+.hero-sub {
+  margin-top: 18px;
+  max-width: 420px;
+}
+
+.hero-actions {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: start;
+  align-items: center;
+  gap: 26px;
+  margin-top: 30px;
+}
+
+.hero-vlabel {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+}
+
+.hero-stat {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background-color: rgba(13, 13, 13, 0.85);
+  padding: 14px 22px;
+}
+
+.hero-stat span {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #999999;
+  display: block;
+}
+
+.hero-stat strong {
+  font-size: 22px;
+  color: #e0b940;
+}
+
+/* faixa de promoções */
+.promo-strip {
+  border-top: 1px solid #333333;
+  border-bottom: 1px solid #333333;
+}
+
+.promo-strip-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  padding: 26px 0;
+  text-align: center;
+}
+
+.promo-item p {
+  font-size: 13px;
+  color: #999999;
+  margin-top: 8px;
+}
+
+.promo-sep {
+  display: none;
+}
+
+/* busca rápida */
+.quick-search {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  padding: 40px;
+}
+
+.quick-search-title {
+  font-size: 24px;
+}
+
+.quick-search-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: 15px;
+}
+
+/* seção "por que Track Cars" */
+.why-number {
+  font-size: 30px;
+  color: #c9a227;
+  font-style: italic;
+}
+
+.why-item h3 {
+  font-size: 18px;
+  margin-top: 12px;
+}
+
+.why-item p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .hero-grid,
+  .quick-search {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-strip-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .quick-search-form {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions {
+    grid-auto-flow: row;
+    justify-content: stretch;
+  }
+}

@@ -1,0 +1,90 @@
+/* ===================================
+   CSS da página QUEM SOMOS (sobre.html)
+   =================================== */
+
+.about-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-story-copy h2 {
+  font-size: 26px;
+  margin-bottom: 18px;
+}
+
+.about-story-copy p {
+  margin-bottom: 14px;
+  font-size: 14.5px;
+  color: #999999;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.stat-item strong {
+  display: block;
+  font-size: 32px;
+  color: #e0b940;
+}
+
+.stat-item span {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #999999;
+}
+
+.value-card {
+  padding: 28px 24px;
+}
+
+.value-vlabel {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.value-card h3 {
+  font-size: 18px;
+}
+
+.value-card p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #999999;
+}
+
+.cta-band {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 20px;
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  padding: 40px;
+}
+
+@media (max-width: 900px) {
+  .about-story {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-band {
+    grid-template-columns: 1fr;
+  }
+}

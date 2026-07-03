@@ -1,0 +1,99 @@
+/* ===================================
+   CSS da página BUSCAR (busca.html)
+   =================================== */
+
+.search-bar {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #333333;
+  padding: 14px;
+  margin-top: 30px;
+  max-width: 600px;
+  color: #c9a227;
+}
+
+.search-bar input {
+  background: none;
+  border: none;
+  color: #f5f5f5;
+  font-size: 15px;
+}
+
+.search-bar input:focus {
+  outline: none;
+}
+
+.search-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.filters {
+  display: grid;
+  gap: 30px;
+}
+
+.filter-group h4 {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #999999;
+  margin-bottom: 12px;
+}
+
+.range-input {
+  width: 100%;
+}
+
+.sort-select {
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  color: #f5f5f5;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 22px;
+}
+
+.result-card {
+  display: block;
+}
+
+.result-img img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.result-body {
+  padding: 18px;
+  display: grid;
+  gap: 8px;
+}
+
+.result-body h3 {
+  font-size: 17px;
+}
+
+@media (max-width: 900px) {
+  .search-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .results-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+}

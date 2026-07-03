@@ -1,0 +1,42 @@
+/* ===================================
+   CSS da página CONTATO (contato.html)
+   =================================== */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.contact-form-wrap {
+  padding: 40px;
+}
+
+.contact-side {
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  padding: 36px 30px;
+  display: grid;
+  gap: 20px;
+}
+
+.contact-side-block h4 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #c9a227;
+  margin-bottom: 8px;
+}
+
+.contact-side-block p {
+  font-size: 14px;
+  color: #999999;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}
